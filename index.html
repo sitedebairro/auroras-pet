@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora's Pet · Banho e tosa sem gaiolas no Pagani, Palhoça</title>
+<meta name="description" content="Banho e tosa no Pagani, Palhoça. Ambiente livre de gaiolas, produtos veganos EcoDog, ozonioterapia e Táxi Dog. Nota 4,8 no Google.">
+<meta name="theme-color" content="#4b3366">
+<meta property="og:title" content="Aurora's Pet · Banho e tosa no Pagani">
+<meta property="og:description" content="Carinho, saúde e bem-estar. Ambiente livre de gaiolas, produtos veganos e Táxi Dog.">
+<meta property="og:image" content="img/spitz-tosa.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #fbf7f2;
+    --cream-2: #f4ede6;
+    --lilac: #8b6bb5;
+    --lilac-soft: #ece3f5;
+    --plum: #4b3366;
+    --plum-2: #36244b;
+    --sage: #7fb394;
+    --mint: #d7ebe0;
+    --pink: #e7a3c4;
+    --text: #2f2438;
+    --muted: #6f6479;
+    --line: rgba(75,51,102,.12);
+    --radius: 26px;
+    --ease: cubic-bezier(.2,.8,.2,1);
+    --wrap: 1160px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--cream); color: var(--text); font: 400 17px/1.65 "Nunito", system-ui, sans-serif; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.05; letter-spacing: -.01em; color: var(--plum); }
+  h2 { font-size: clamp(34px, 4.6vw, 54px); }
+  h2 em, h1 em { font-style: italic; color: var(--lilac); }
+  .wrap { width: min(var(--wrap), 100% - 32px); margin-inline: auto; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font: 800 13px/1 "Nunito", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sage); margin-bottom: 18px; }
+  .eyebrow svg { width: 16px; height: 16px; }
+  .lead { color: var(--muted); font-size: 19px; max-width: 34em; }
+  section { position: relative; padding: 110px 0; }
+  :focus-visible { outline: 3px solid var(--lilac); outline-offset: 3px; border-radius: 8px; }
+
+  /* BOTÕES */
+  .btn { display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font: 800 16px/1 "Nunito", sans-serif; transition: transform .3s var(--ease), box-shadow .3s, background .3s, color .3s; white-space: nowrap; }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn-primary { background: var(--plum); color: #fff; box-shadow: 0 14px 30px -12px rgba(75,51,102,.7); }
+  .btn-primary:hover { transform: translateY(-2px); background: var(--plum-2); box-shadow: 0 20px 40px -14px rgba(75,51,102,.8); }
+  .btn-soft { background: #fff; color: var(--plum); border: 1.5px solid var(--line); }
+  .btn-soft:hover { border-color: var(--lilac); color: var(--lilac); transform: translateY(-2px); }
+
+  /* NAV */
+  .nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .4s, box-shadow .4s; }
+  .nav.solid { background: rgba(251,247,242,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 20px; }
+  .brand { display: flex; flex-direction: column; line-height: 1; }
+  .brand b { font: 600 27px/1 "Fraunces", serif; color: var(--plum); }
+  .brand span { font: 700 10.5px/1 "Nunito", sans-serif; letter-spacing: .28em; text-transform: uppercase; color: var(--sage); margin-top: 6px; }
+  .nav ul { display: flex; gap: 30px; list-style: none; font-weight: 700; font-size: 15px; color: var(--muted); }
+  .nav ul a:hover { color: var(--plum); }
+  .nav .btn { height: 46px; padding: 0 20px; font-size: 15px; }
+  @media (max-width: 900px) { .nav ul { display: none; } }
+  @media (max-width: 480px) { .brand span { letter-spacing: .12em; font-size: 9.5px; } .brand b { font-size: 24px; } }
+
+  /* HERO */
+  .hero { min-height: 100svh; padding: 130px 0 80px; display: flex; align-items: center; overflow: hidden; background: radial-gradient(1000px 600px at 85% 20%, var(--lilac-soft), transparent 60%), radial-gradient(800px 500px at 5% 90%, var(--mint), transparent 60%), var(--cream); }
+  #bolhas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+  .hero .wrap { position: relative; z-index: 2; display: grid; grid-template-columns: 1.05fr .95fr; gap: 60px; align-items: center; }
+  .hero h1 { font-size: clamp(46px, 6.4vw, 84px); margin-bottom: 24px; }
+  .hero .lead { margin-bottom: 34px; }
+  .hero .ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .nota { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px; padding: 8px 16px 8px 10px; background: #fff; border: 1px solid var(--line); border-radius: 999px; font-weight: 700; font-size: 14.5px; color: var(--plum); }
+  .nota .estrelas { color: #f2b544; letter-spacing: 1px; }
+  .hero-foto { position: relative; justify-self: center; width: min(440px, 100%); }
+  .hero-foto .arco { position: relative; border-radius: 240px 240px 32px 32px; overflow: hidden; aspect-ratio: 3 / 4; box-shadow: 0 40px 80px -40px rgba(75,51,102,.55); border: 8px solid #fff; transform: rotate(-2deg); }
+  .hero-foto .arco img { width: 100%; height: 100%; object-fit: cover; }
+  .selo { position: absolute; background: #fff; border-radius: 20px; padding: 14px 18px; box-shadow: 0 18px 40px -18px rgba(75,51,102,.45); font-weight: 800; font-size: 14.5px; color: var(--plum); display: flex; align-items: center; gap: 10px; animation: flutua 6s ease-in-out infinite; }
+  .selo i { font-style: normal; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-size: 18px; flex: none; }
+  .selo.s1 { left: -46px; top: 18%; }
+  .selo.s1 i { background: var(--mint); }
+  .selo.s2 { right: -30px; bottom: 14%; animation-delay: -3s; }
+  .selo.s2 i { background: var(--lilac-soft); }
+  @keyframes flutua { 50% { transform: translateY(-10px); } }
+  @media (max-width: 900px) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 50px; }
+    .hero-foto { width: min(340px, 86%); }
+    .selo.s1 { left: -24px; } .selo.s2 { right: -18px; }
+  }
+
+  /* DIFERENCIAIS */
+  .faixa { padding: 0; margin-top: -40px; position: relative; z-index: 3; }
+  .difs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .dif { background: #fff; border-radius: 22px; padding: 26px 24px; border: 1px solid var(--line); box-shadow: 0 20px 40px -30px rgba(75,51,102,.35); }
+  .dif .ic { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; font-size: 24px; margin-bottom: 14px; }
+  .dif h3 { font-size: 21px; margin-bottom: 6px; }
+  .dif p { color: var(--muted); font-size: 15.5px; line-height: 1.5; }
+  @media (max-width: 900px) { .difs { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .difs { grid-template-columns: 1fr; } }
+
+  /* AMBIENTE */
+  .ambiente .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; align-items: center; }
+  .ambiente .fotos { position: relative; }
+  .ambiente .fotos img { border-radius: var(--radius); box-shadow: 0 30px 60px -36px rgba(75,51,102,.5); }
+  .ambiente .fotos .f1 { width: 78%; aspect-ratio: 3/4; object-fit: cover; }
+  .ambiente .fotos .f2 { position: absolute; right: 0; bottom: -40px; width: 52%; aspect-ratio: 4/3; object-fit: cover; border: 7px solid var(--cream); }
+  .ambiente h2 { margin-bottom: 22px; }
+  .ambiente .lead { margin-bottom: 26px; }
+  .checks { list-style: none; display: grid; gap: 14px; }
+  .checks li { display: flex; gap: 14px; align-items: flex-start; font-weight: 600; }
+  .checks li::before { content: ""; flex: none; width: 26px; height: 26px; margin-top: 1px; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234b7a5e' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat; }
+  @media (max-width: 900px) { .ambiente .wrap { grid-template-columns: 1fr; gap: 80px; } }
+
+  /* SERVIÇOS */
+  .servicos { background: var(--plum); color: #f3edf8; overflow: hidden; }
+  .servicos h2 { color: #fff; }
+  .servicos h2 em { color: var(--pink); }
+  .servicos .lead { color: #cfc2dd; }
+  .servicos .topo { display: flex; justify-content: space-between; align-items: end; gap: 30px; flex-wrap: wrap; margin-bottom: 50px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; perspective: 1200px; }
+  .card { --rx: 0deg; --ry: 0deg; position: relative; padding: 30px 28px; border-radius: 24px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); transform: rotateX(var(--rx)) rotateY(var(--ry)); transform-style: preserve-3d; transition: transform .5s var(--ease), background .3s; }
+  .card:hover { background: rgba(255,255,255,.1); }
+  .card .ic { font-size: 30px; margin-bottom: 16px; transform: translateZ(30px); }
+  .card h3 { color: #fff; font-size: 24px; margin-bottom: 8px; transform: translateZ(20px); }
+  .card p { color: #cfc2dd; font-size: 15.5px; line-height: 1.55; }
+  .card .preco { display: inline-block; margin-top: 14px; font-weight: 800; font-size: 14px; color: var(--plum); background: var(--mint); padding: 6px 12px; border-radius: 999px; }
+  @media (max-width: 900px) { .cards { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+
+  /* PLANOS */
+  .planos .wrap { text-align: center; }
+  .planos .lead { margin: 0 auto 50px; }
+  .planos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 900px; margin: 0 auto; text-align: left; }
+  .plano { background: #fff; border-radius: 28px; padding: 36px 34px; border: 1px solid var(--line); position: relative; overflow: hidden; }
+  .plano.destaque { background: linear-gradient(160deg, var(--lilac-soft), #fff 70%); border-color: rgba(139,107,181,.35); }
+  .plano .tag { position: absolute; top: 22px; right: 22px; font: 800 12px/1 "Nunito"; letter-spacing: .12em; text-transform: uppercase; background: var(--plum); color: #fff; padding: 7px 12px; border-radius: 999px; }
+  .plano h3 { font-size: 30px; margin-bottom: 4px; }
+  .plano .freq { color: var(--lilac); font-weight: 800; margin-bottom: 22px; }
+  .plano .checks { margin-bottom: 28px; font-size: 15.5px; }
+  .eco { margin: 34px auto 0; display: inline-flex; align-items: center; gap: 12px; background: var(--mint); color: #2f5a42; font-weight: 700; padding: 12px 22px; border-radius: 999px; font-size: 15px; }
+  @media (max-width: 760px) { .planos-grid { grid-template-columns: 1fr; } }
+
+  /* DONAS */
+  .donas { background: var(--cream-2); }
+  .donas .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: center; }
+  .donas blockquote { font: 500 italic clamp(24px, 2.6vw, 32px)/1.35 "Fraunces", serif; color: var(--plum); margin: 26px 0; }
+  .donas .assin { font: 600 26px/1 "Fraunces", serif; color: var(--lilac); }
+  .donas .foto { justify-self: center; width: min(360px, 100%); }
+  .donas .foto img { border-radius: 200px 200px 28px 28px; aspect-ratio: 9/14; object-fit: cover; border: 8px solid #fff; box-shadow: 0 30px 60px -34px rgba(75,51,102,.6); transform: rotate(2deg); }
+  @media (max-width: 900px) { .donas .wrap { grid-template-columns: 1fr; gap: 40px; } }
+
+  /* GALERIA */
+  .galeria .topo { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+  .trilho { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 16px 20px; margin: 0 -16px; scrollbar-width: none; }
+  .trilho::-webkit-scrollbar { display: none; }
+  .trilho figure { flex: none; width: 250px; scroll-snap-align: start; border-radius: 22px; overflow: hidden; aspect-ratio: 9/14; background: var(--lilac-soft); transition: transform .4s var(--ease); }
+  .trilho figure:hover { transform: translateY(-6px) rotate(-1deg); }
+  .trilho img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* AVALIAÇÕES */
+  .avaliacoes { background: linear-gradient(180deg, var(--cream), var(--lilac-soft)); }
+  .avaliacoes .wrap > header { text-align: center; margin-bottom: 50px; }
+  .grande { display: inline-flex; align-items: baseline; gap: 12px; font: 600 64px/1 "Fraunces", serif; color: var(--plum); margin-bottom: 8px; }
+  .grande small { font: 700 18px/1 "Nunito"; color: var(--muted); }
+  .depos { columns: 3 300px; column-gap: 18px; }
+  .depo { break-inside: avoid; background: #fff; border-radius: 22px; padding: 26px; margin-bottom: 18px; border: 1px solid var(--line); }
+  .depo .estrelas { color: #f2b544; letter-spacing: 2px; margin-bottom: 10px; }
+  .depo p { font-size: 16px; margin-bottom: 14px; }
+  .depo cite { font-style: normal; font-weight: 800; color: var(--plum); font-size: 14.5px; }
+
+  /* TÁXI DOG */
+  .taxi .caixa { background: var(--sage); color: #fff; border-radius: 34px; padding: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; overflow: hidden; position: relative; }
+  .taxi h2 { color: #fff; }
+  .taxi h2 em { color: #fff7d6; }
+  .taxi p { color: #eef7f1; font-size: 18px; margin: 18px 0 28px; }
+  .bairros { display: flex; flex-wrap: wrap; gap: 10px; }
+  .bairros span { background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.35); padding: 10px 18px; border-radius: 999px; font-weight: 700; }
+  .carro { font-size: 120px; text-align: center; animation: anda 4s ease-in-out infinite; }
+  @keyframes anda { 50% { transform: translateX(16px) rotate(-2deg); } }
+  @media (max-width: 860px) { .taxi .caixa { grid-template-columns: 1fr; padding: 40px 28px; } .carro { display: none; } }
+
+  /* FESTAS */
+  .festas { padding-top: 0; }
+  .festas .caixa { border: 2px dashed rgba(139,107,181,.4); border-radius: 30px; padding: 40px; display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; background: #fff; }
+  .festas .icone { font-size: 64px; }
+  .festas h3 { font-size: 30px; margin-bottom: 14px; }
+  .dias { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .dias div { border-radius: 14px; padding: 10px 14px; font-weight: 700; font-size: 14.5px; }
+  .dias .f { background: var(--cream-2); color: var(--muted); }
+  .dias .a { background: var(--mint); color: #2f5a42; }
+  @media (max-width: 700px) { .festas .caixa { grid-template-columns: 1fr; padding: 28px; } }
+
+  /* ONDE */
+  .onde .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: stretch; }
+  .onde .info { display: flex; flex-direction: column; gap: 22px; justify-content: center; }
+  .onde .linha { display: flex; gap: 16px; }
+  .onde .linha i { font-style: normal; width: 46px; height: 46px; border-radius: 14px; background: var(--lilac-soft); display: grid; place-items: center; font-size: 20px; flex: none; }
+  .onde .linha b { display: block; color: var(--plum); }
+  .onde .linha span { color: var(--muted); }
+  .onde .mapa { border-radius: var(--radius); overflow: hidden; min-height: 380px; border: 1px solid var(--line); position: relative; }
+  .onde .mapa img { width: 100%; height: 55%; object-fit: cover; }
+  .onde .mapa iframe { width: 100%; height: 45%; border: 0; display: block; }
+  @media (max-width: 900px) { .onde .wrap { grid-template-columns: 1fr; } .onde .mapa { min-height: 520px; } }
+
+  /* CTA FINAL */
+  .final { text-align: center; background: var(--plum); color: #fff; padding: 100px 0; overflow: hidden; }
+  .final h2 { color: #fff; margin-bottom: 18px; }
+  .final h2 em { color: var(--pink); }
+  .final p { color: #cfc2dd; margin: 0 auto 34px; max-width: 30em; font-size: 18px; }
+  .final .btn-primary { background: #fff; color: var(--plum); }
+  .final .btn-primary:hover { background: var(--mint); }
+
+  footer { background: var(--plum-2); color: #b9aac9; padding: 34px 0; font-size: 14.5px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+
+  .assinatura { display: inline-flex; align-items: center; gap: 7px; color: inherit; opacity: .75; transition: opacity .2s, color .2s; }
+  .assinatura b { font-weight: 700; letter-spacing: .02em; }
+  .assinatura i { font-style: normal; animation: cursor-pisca 1.1s steps(1) infinite; color: #ff6b35; }
+  .assinatura em { font-style: normal; color: #ff6b35; }
+  .assinatura:hover, .assinatura:focus-visible { opacity: 1; color: var(--pink); }
+  @keyframes cursor-pisca { 50% { opacity: 0; } }
+
+  /* WHATSAPP FLUTUANTE */
+  .zap { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 62px; height: 62px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); transition: transform .3s var(--ease); }
+  .zap:hover { transform: scale(1.08); }
+  .zap svg { width: 32px; height: 32px; fill: #fff; }
+
+  /* REVELAR */
+  .rv { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .rv.on { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rv { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="brand" aria-label="Aurora's Pet, início"><b>Aurora's Pet</b><span>Carinho · Saúde · Bem-estar</span></a>
+    <ul>
+      <li><a href="#ambiente">O espaço</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#onde">Onde estamos</a></li>
+    </ul>
+    <a class="btn btn-primary" href="https://wa.me/5548988404615?text=Oi!%20Quero%20agendar%20um%20banho%20pro%20meu%20pet." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="topo">
+  <canvas id="bolhas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="nota rv"><span class="estrelas">★★★★★</span> 4,8 no Google · 20 avaliações</div>
+      <h1 class="rv">Banho e tosa <em>sem gaiolas</em>, com carinho de verdade.</h1>
+      <p class="lead rv">No Pagani, em Palhoça. Aqui o seu pet fica solto num espaço aconchegante, toma banho com produtos veganos e volta pra casa lindo e cheiroso.</p>
+      <div class="ctas rv">
+        <a class="btn btn-primary" href="https://wa.me/5548988404615?text=Oi!%20Quero%20agendar%20um%20banho%20pro%20meu%20pet." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1a15 15 0 0 1-1.6-.6 12.3 12.3 0 0 1-4.7-4.2 5.4 5.4 0 0 1-1.1-2.9c0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-soft" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-foto rv">
+      <div class="arco"><img src="img/spitz-tosa.jpg" alt="Spitz alemão branco recém-tosado, com lacinho lilás, na mesa de tosa da Aurora's Pet"></div>
+      <div class="selo s1"><i>🌿</i> Produtos veganos</div>
+      <div class="selo s2"><i>💜</i> Livre de gaiolas</div>
+    </div>
+  </div>
+</header>
+
+<!-- DIFERENCIAIS -->
+<section class="faixa">
+  <div class="wrap difs">
+    <div class="dif rv"><div class="ic" style="background:var(--mint)">🐾</div><h3>Sem gaiolas</h3><p>Os pets ficam soltos e tranquilos enquanto esperam.</p></div>
+    <div class="dif rv"><div class="ic" style="background:var(--lilac-soft)">🌿</div><h3>Veganos EcoDog</h3><p>Todos os banhos com produtos 100% veganos.</p></div>
+    <div class="dif rv"><div class="ic" style="background:#fde8f1">👀</div><h3>Você acompanha</h3><p>Dá pra ver cada etapa do banho e da tosa.</p></div>
+    <div class="dif rv"><div class="ic" style="background:#fff3d6">🚗</div><h3>Táxi Dog</h3><p>Buscamos e levamos seu pet em casa.</p></div>
+  </div>
+</section>
+
+<!-- AMBIENTE -->
+<section class="ambiente" id="ambiente">
+  <div class="wrap">
+    <div class="fotos rv">
+      <img class="f1" src="img/recepcao.jpg" alt="Recepção da Aurora's Pet, com a casinha de madeira na parede, plantas e cadeiras brancas">
+      <img class="f2" src="img/fachada.jpg" alt="Fachada lilás da Aurora's Pet com patinhas na vitrine">
+    </div>
+    <div>
+      <span class="eyebrow">O nosso espaço</span>
+      <h2 class="rv">Um cantinho pensado <em>pro bem-estar</em> deles.</h2>
+      <p class="lead rv">A gente sonhou muito com um lugar assim. Limpo, claro, com cheirinho bom e sem nenhuma gaiola. Pet que chega com medo sai querendo ficar.</p>
+      <ul class="checks rv">
+        <li>Ambiente seguro, limpo e tranquilo</li>
+        <li>Cada pet é tratado no seu tempo, sem pressa</li>
+        <li>Aquele cheirinho bom que dura</li>
+        <li>Cães, gatos e até coelhos são bem-vindos</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="topo">
+      <div>
+        <span class="eyebrow" style="color:var(--pink)">Serviços</span>
+        <h2>Tudo que o seu pet <em>merece</em>.</h2>
+      </div>
+      <p class="lead">Preço combinado antes, sempre. Pede a tabela pelo WhatsApp que a gente manda na hora.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="ic">🛁</div><h3>Banho com carinho</h3><p>Pelagem linda e macia, com produtos veganos e secagem cuidadosa.</p><span class="preco">Filhote a partir de R$ 50</span></article>
+      <article class="card"><div class="ic">✂️</div><h3>Tosa</h3><p>Higiênica, na tesoura ou na máquina, do jeitinho que você pedir.</p></article>
+      <article class="card"><div class="ic">💧</div><h3>Hidratação</h3><p>Pra pelagem e também pras patinhas, focinho e cotovelos ressecados.</p></article>
+      <article class="card"><div class="ic">🫧</div><h3>Ozonioterapia</h3><p>Ajuda na saúde da pele e da pelagem. Um carinho a mais no banho.</p><span class="preco">R$ 50</span></article>
+      <article class="card"><div class="ic">🌈</div><h3>Cromoterapia</h3><p>Luz e cor pra deixar o banho mais calmo e relaxante.</p></article>
+      <article class="card"><div class="ic">🐱</div><h3>Miaumigos</h3><p>Banho e tosa pra gatos e coelhos, com todo o cuidado que eles pedem.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="planos" id="planos">
+  <div class="wrap">
+    <span class="eyebrow">Planos</span>
+    <h2 class="rv">Pet <em>sempre</em> limpinho e cheiroso.</h2>
+    <p class="lead rv">Com o plano, o banho já fica na agenda e ainda vem um monte de cuidado incluso.</p>
+    <div class="planos-grid">
+      <div class="plano destaque rv">
+        <span class="tag">Mais pedido</span>
+        <h3>Mensal</h3>
+        <div class="freq">1 banho por semana · 4 no mês</div>
+        <ul class="checks">
+          <li>1 hidratação por mês</li>
+          <li>1 sessão de ozonioterapia por mês</li>
+          <li>Tosa higiênica sempre que precisar</li>
+          <li>Corte de unhas e limpeza de orelhinhas</li>
+        </ul>
+        <a class="btn btn-primary" href="https://wa.me/5548988404615?text=Oi!%20Quero%20saber%20do%20plano%20mensal." target="_blank" rel="noopener">Quero o mensal</a>
+      </div>
+      <div class="plano rv">
+        <h3>Quinzenal</h3>
+        <div class="freq">1 banho a cada 15 dias · 2 no mês</div>
+        <ul class="checks">
+          <li>1 hidratação por mês</li>
+          <li>1 sessão de ozonioterapia por mês</li>
+          <li>Tosa higiênica sempre que precisar</li>
+          <li>Corte de unhas e limpeza de orelhinhas</li>
+        </ul>
+        <a class="btn btn-soft" href="https://wa.me/5548988404615?text=Oi!%20Quero%20saber%20do%20plano%20quinzenal." target="_blank" rel="noopener">Quero o quinzenal</a>
+      </div>
+    </div>
+    <div class="eco rv">🌿 Todos os procedimentos com produtos 100% veganos da EcoDog</div>
+  </div>
+</section>
+
+<!-- DONAS -->
+<section class="donas">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Quem cuida</span>
+      <h2 class="rv">Feito por quem <em>ama</em> bicho.</h2>
+      <blockquote class="rv">“Aqui na Aurora’s Pet, cada detalhe é pensado para o bem-estar do seu melhor amigo.”</blockquote>
+      <div class="assin rv">Com amor, Andrezza e Leizza</div>
+    </div>
+    <div class="foto rv"><img src="img/donas.jpg" alt="Andrezza e Leizza, donas da Aurora's Pet, na inauguração do espaço"></div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria">
+  <div class="wrap">
+    <div class="topo">
+      <div>
+        <span class="eyebrow">Clientes do dia</span>
+        <h2 class="rv">Saíram <em>assim</em> daqui.</h2>
+      </div>
+      <a class="btn btn-soft" href="https://www.instagram.com/auroras_pet/" target="_blank" rel="noopener">Ver mais no @auroras_pet</a>
+    </div>
+    <div class="trilho" tabindex="0" aria-label="Fotos de pets atendidos">
+      <figure><img src="img/passeio.jpg" alt="Spitz branco com lacinho amarelo dentro da bolsa de passeio" loading="lazy"></figure>
+      <figure><img src="img/lacinho.jpg" alt="Spitz com gravatinha azul depois do banho" loading="lazy"></figure>
+      <figure><img src="img/spitz-lacos.jpg" alt="Spitz laranja com lacinhos rosa na cabeça" loading="lazy"></figure>
+      <figure><img src="img/aussies.jpg" alt="Dois pastores australianos sendo escovados" loading="lazy"></figure>
+      <figure><img src="img/banho.jpg" alt="Cachorrinho tomando banho na banheira rosa" loading="lazy"></figure>
+      <figure><img src="img/amigos.jpg" alt="Dois cachorros soltos na recepção, sem gaiola" loading="lazy"></figure>
+      <figure><img src="img/secagem.jpg" alt="Cachorro de pelo longo relaxando depois da secagem" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="avaliacoes">
+  <div class="wrap">
+    <header>
+      <div class="grande rv">4,8 <small>★★★★★ · 20 avaliações no Google</small></div>
+      <h2 class="rv">Quem traz, <em>volta</em>.</h2>
+    </header>
+    <div class="depos">
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Lugar lindo e aconchegante. Detalhe importante: os pets não ficam em gaiolas! Ficam livres e são tratados com muito carinho.</p><cite>Daniele G.</cite></div>
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Cuidado, respeito e carinho por cada pet. Lugar seguro, onde posso acompanhar cada etapa. Cheiro maravilhoso com durabilidade.</p><cite>Vera Lúcia R.</cite></div>
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Minha cadela tem traumas de um abandono e era difícil levar pro banho. Foi tão bem tratada que queria até ficar mais.</p><cite>Maycon A.</cite></div>
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Por ser uma Spitz, a Amora precisa de cuidado redobrado, e vocês tiveram tudo isso. Dá pra perceber quando é feito com amor pelos animais.</p><cite>Luanna K.</cite></div>
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Melhor serviço que tenho encontrado na cidade. Um lugar que cuida do nosso pet com muito respeito.</p><cite>Thayane A.</cite></div>
+      <div class="depo rv"><div class="estrelas">★★★★★</div><p>Meus filhos só querem ir no pet Aurora agora.</p><cite>Gaby G.</cite></div>
+    </div>
+  </div>
+</section>
+
+<!-- TÁXI DOG -->
+<section class="taxi">
+  <div class="wrap">
+    <div class="caixa rv">
+      <div>
+        <h2>Sem tempo? A gente <em>busca</em>.</h2>
+        <p>O Táxi Dog leva e traz seu pet com segurança e conforto. Atendemos estes bairros de Palhoça:</p>
+        <div class="bairros"><span>Pagani</span><span>Ponte do Imaruim</span><span>Centro</span><span>Aririú</span><span>São Sebastião</span><span>Madri</span><span>Caminho Novo</span><span>Pedra Branca</span></div>
+      </div>
+      <div class="carro" aria-hidden="true">🚙🐶</div>
+    </div>
+  </div>
+</section>
+
+<!-- FESTAS -->
+<section class="festas">
+  <div class="wrap">
+    <div class="caixa rv">
+      <div class="icone" aria-hidden="true">🎄</div>
+      <div>
+        <h3>Agenda de fim de ano</h3>
+        <p style="color:var(--muted);margin-bottom:16px">Garante o banho antes das festas, que a agenda enche rápido.</p>
+        <div class="dias">
+          <div class="f">24 a 27/12 · Fechado</div>
+          <div class="a">28 e 29/12 · Aberto</div>
+          <div class="f">30 e 31/12 · Fechado</div>
+          <div class="f">01 a 04/01 · Fechado</div>
+          <div class="a">05/01 · Voltamos!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ONDE -->
+<section class="onde" id="onde">
+  <div class="wrap">
+    <div class="info">
+      <span class="eyebrow">Onde estamos</span>
+      <h2 class="rv">Vem conhecer o <em>espaço</em>.</h2>
+      <div class="linha rv"><i>📍</i><div><b>Comercial Stellato, Sala 01</b><span>R. Najla Carone Guedert, 820 · Pagani, Palhoça</span></div></div>
+      <div class="linha rv"><i>🕗</i><div><b>Segunda a sexta</b><span>8h às 18h, com hora marcada</span></div></div>
+      <div class="linha rv"><i>💬</i><div><b>(48) 98840-4615</b><span>Agendamento pelo WhatsApp</span></div></div>
+      <div class="rv"><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=Aurora%E2%80%99s+Pet+Banho+e+Tosa+Palho%C3%A7a" target="_blank" rel="noopener">Como chegar</a></div>
+    </div>
+    <div class="mapa rv">
+      <img src="img/fachada.jpg" alt="Fachada da Aurora's Pet" loading="lazy">
+      <iframe title="Mapa da Aurora's Pet" loading="lazy" src="https://www.google.com/maps?q=-27.6423611,-48.674786&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Bora deixar seu pet <em>lindo</em>?</h2>
+    <p class="rv">Chama no WhatsApp, conta o porte e a gente te passa o valor e o melhor horário.</p>
+    <a class="btn btn-primary rv" href="https://wa.me/5548988404615?text=Oi!%20Quero%20agendar%20um%20banho%20pro%20meu%20pet." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Aurora's Pet · Banho e Tosa · Palhoça, SC</span>
+    <a class="assinatura" href="https://wa.me/5548996937220?text=Oi!%20Vi%20o%20site%20da%20Aurora's%20Pet%20e%20quero%20um%20site%20tamb%C3%A9m." target="_blank" rel="noopener" aria-label="Site feito pelo Site de Bairro (abre o WhatsApp)"><span>feito pelo <b><em>&lt;</em>sitedebairro<i>_</i><em>&gt;</em></b></span></a>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5548988404615?text=Oi!%20Quero%20agendar%20um%20banho%20pro%20meu%20pet." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1a15 15 0 0 1-1.6-.6 12.3 12.3 0 0 1-4.7-4.2 5.4 5.4 0 0 1-1.1-2.9c0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+</a>
+
+<script>
+  // Nav sólida ao rolar
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('solid', scrollY > 30);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Revelar ao rolar
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // Inclinação 3D nos cards
+  if (matchMedia('(hover: hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.card').forEach(c => {
+      c.addEventListener('pointermove', e => {
+        const r = c.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        c.style.setProperty('--ry', (x * 12) + 'deg'); c.style.setProperty('--rx', (-y * 12) + 'deg');
+      });
+      c.addEventListener('pointerleave', () => { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
+    });
+  }
+</script>
+
+<!-- Bolhas de sabão em 3D -->
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+<script type="module">
+import * as THREE from "three";
+const canvas = document.getElementById('bolhas');
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.6));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, 1, .1, 100);
+camera.position.z = 14;
+
+// Ambiente suave pra dar o brilho de bolha de sabão
+const pm = new THREE.PMREMGenerator(renderer);
+const env = new THREE.Scene();
+const corEnv = (c, x, y, z, s) => { const m = new THREE.Mesh(new THREE.SphereGeometry(s, 16, 16), new THREE.MeshBasicMaterial({ color: c })); m.position.set(x, y, z); env.add(m); };
+env.background = new THREE.Color('#fbf7f2');
+corEnv('#c9a7f0', 6, 4, -4, 3); corEnv('#9fe0bd', -6, -3, -3, 3); corEnv('#f7b6d6', 0, 6, 4, 2.5); corEnv('#ffffff', -3, 5, 6, 2);
+scene.environment = pm.fromScene(env, .04).texture;
+
+const mat = new THREE.MeshPhysicalMaterial({ color: '#ffffff', metalness: .2, roughness: .05, iridescence: 1, iridescenceIOR: 1.3, iridescenceThicknessRange: [200, 600], transparent: true, opacity: .32, depthWrite: false, envMapIntensity: 2.2, side: THREE.DoubleSide });
+const geo = new THREE.SphereGeometry(1, 48, 48);
+const bolhas = [];
+const N = innerWidth < 700 ? 9 : 16;
+for (let i = 0; i < N; i++) {
+  const b = new THREE.Mesh(geo, mat);
+  const s = .25 + Math.random() * .9;
+  b.scale.setScalar(s);
+  b.position.set((Math.random() - .5) * 20, (Math.random() - .5) * 12, (Math.random() - .5) * 6);
+  b.userData = { v: .006 + Math.random() * .012, f: Math.random() * 6.28, s };
+  scene.add(b); bolhas.push(b);
+}
+scene.add(new THREE.AmbientLight('#ffffff', .6));
+const luz = new THREE.DirectionalLight('#ffffff', 1.2); luz.position.set(3, 5, 6); scene.add(luz);
+
+const mouse = { x: 0, y: 0 };
+addEventListener('pointermove', e => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; }, { passive: true });
+
+function resize() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+let visivel = true;
+new IntersectionObserver(([e]) => visivel = e.isIntersecting).observe(canvas);
+const t0 = performance.now();
+function loop(t) {
+  requestAnimationFrame(loop);
+  if (!visivel) return;
+  const tt = (t - t0) / 1000;
+  bolhas.forEach(b => {
+    const d = b.userData;
+    b.position.y += d.v;
+    b.position.x += Math.sin(tt * .8 + d.f) * .004;
+    const p = 1 + Math.sin(tt * 2 + d.f) * .03;
+    b.scale.set(d.s * p, d.s / p, d.s * p);
+    if (b.position.y > 8) { b.position.y = -8; b.position.x = (Math.random() - .5) * 20; }
+  });
+  camera.position.x += (mouse.x * 1.5 - camera.position.x) * .04;
+  camera.position.y += (-mouse.y * 1 - camera.position.y) * .04;
+  camera.lookAt(0, 0, 0);
+  renderer.render(scene, camera);
+}
+if (reduz) renderer.render(scene, camera); else requestAnimationFrame(loop);
+</script>
+</body>
+</html>
